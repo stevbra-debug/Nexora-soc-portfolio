@@ -9,4 +9,4 @@ Concevoir et déployer un réseau d'entreprise segmenté pour Nexora Systems (VL
 - Sécurité périmétrique
 
 ## Rapport
-📄 *Rapport technique à venir — ajouter le PDF dans ce dossier.*
+📄 [Rapport_Technique_Lab2_FortiGate_NEXORA.pdf](./Rapport_Technique_Lab2_FortiGate_NEXORA.pdf)

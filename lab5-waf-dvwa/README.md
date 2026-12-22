@@ -10,4 +10,4 @@ Démontrer l'apport d'un WAF dans la détection d'attaques web : attaques SQLi e
 - Analyse comparative avant/après protection
 
 ## Rapport
-📄 *Rapport technique à venir — ajouter le PDF dans ce dossier.*
+📄 [Rapport_Technique_Lab5_WAF_Detection_Web_Nexora_Systems.pdf](./Rapport_Technique_Lab5_WAF_Detection_Web_Nexora_Systems.pdf)

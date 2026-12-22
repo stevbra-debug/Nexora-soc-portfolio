@@ -10,4 +10,4 @@ Déployer, pour Nexora Systems, une infrastructure Active Directory complète : 
 - Mise en place d'un serveur de fichiers partagé
 
 ## Rapport
-📄 *Rapport technique à venir — ajouter le PDF dans ce dossier.*
+📄 [Rapport_Technique_Lab1_AD_NEXORA.pdf](./Rapport_Technique_Lab1_AD_NEXORA.pdf)

@@ -10,4 +10,4 @@ Mettre en place un SOC bout-en-bout pour Nexora Systems : SIEM Wazuh, EDR natif,
 - Analyse d'alertes de sécurité
 
 ## Rapport
-📄 *Rapport technique à venir — ajouter le PDF dans ce dossier.*
+📄 [Rapport_Technique_Lab3_SOC_Wazuh_Nexora_Systems.pdf](./Rapport_Technique_Lab3_SOC_Wazuh_Nexora_Systems.pdf)
