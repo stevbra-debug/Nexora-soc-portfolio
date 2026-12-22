@@ -20,6 +20,7 @@ Chaque lab est documenté par un rapport technique complet (captures d'écran, c
 | Projet | Thème | Statut |
 |--------|-------|--------|
 | [Hacking d'un serveur VoIP](./projet-voip-hacking) | Intrusion et exploitation d'un service VoIP (offensif, hors labs SOC) | ✅ Terminé |
+| [Messagerie interne Zimbra](./projet-messagerie-zimbra) | Déploiement d'un service de messagerie interne sécurisé (ZCS, DNS local, SSL, antivirus/antispam) | ✅ Terminé |
 
 ## À propos
 
