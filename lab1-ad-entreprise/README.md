@@ -9,5 +9,8 @@ Déployer, pour Nexora Systems, une infrastructure Active Directory complète : 
 - Délégation de contrôle
 - Mise en place d'un serveur de fichiers partagé
 
+## Outils utilisés
+Windows Server (AD DS, DNS, DHCP), GPMC (Gestion des stratégies de groupe), clients Windows
+
 ## Rapport
 📄 [Rapport_Technique_Lab1_AD_NEXORA.pdf](./Rapport_Technique_Lab1_AD_NEXORA.pdf)

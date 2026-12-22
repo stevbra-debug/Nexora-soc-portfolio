@@ -9,5 +9,8 @@ Démontrer l'apport d'un WAF dans la détection d'attaques web : attaques SQLi e
 - Intégration des logs WAF dans un SIEM (Wazuh)
 - Analyse comparative avant/après protection
 
+## Outils utilisés
+DVWA, Kali Linux, ModSecurity + OWASP CRS, Wazuh, Suricata, Apache
+
 ## Rapport
 📄 [Rapport_Technique_Lab5_WAF_Detection_Web_Nexora_Systems.pdf](./Rapport_Technique_Lab5_WAF_Detection_Web_Nexora_Systems.pdf)

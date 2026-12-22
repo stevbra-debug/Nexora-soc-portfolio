@@ -22,6 +22,16 @@ Chaque lab est documenté par un rapport technique complet (captures d'écran, c
 | [Hacking d'un serveur VoIP](./projet-voip-hacking) | Intrusion et exploitation d'un service VoIP (offensif, hors labs SOC) | ✅ Terminé |
 | [Messagerie interne Zimbra](./projet-messagerie-zimbra) | Déploiement d'un service de messagerie interne sécurisé (ZCS, DNS local, SSL, antivirus/antispam) | ✅ Terminé |
 
+## Compétences & certifications
+
+- **Certifications** : CCNA, CEH (Certified Ethical Hacker), CompTIA Security+, Fortinet NSE 4
+- **SIEM / détection** : Wazuh, Suricata
+- **Sécurité réseau** : FortiGate (segmentation, politiques, NAT/VIP), ACL, VPN
+- **Infrastructure** : Active Directory (GPO, délégation, multi-OU), Zimbra, DNS/DHCP
+- **Sécurité applicative** : OWASP Top 10 (SQLi, XSS), ModSecurity/OWASP CRS
+- **Réponse à incident** : triage phishing, analyse de malware
+- **Réseau d'entreprise** : VLAN, OSPF, HSRP, EtherChannel, Cisco Packet Tracer
+
 ## À propos
 
 Ce portfolio est maintenu par [stevbra-debug](https://github.com/stevbra-debug) dans le cadre d'une spécialisation SOC / cybersécurité défensive.

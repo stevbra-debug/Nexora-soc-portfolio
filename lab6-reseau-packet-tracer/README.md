@@ -10,6 +10,9 @@ Concevoir et déployer un réseau d'entreprise Nexora Systems sous Cisco Packet 
 - NAT, ACL, durcissement des accès (SSH)
 - Téléphonie IP et Wi-Fi
 
+## Outils utilisés
+Cisco Packet Tracer (routeurs, switches L2/L3, téléphones IP, point d'accès Wi-Fi)
+
 ## Statut
 🔄 En cours.
 

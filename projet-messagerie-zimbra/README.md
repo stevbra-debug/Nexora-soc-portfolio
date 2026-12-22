@@ -9,5 +9,8 @@ Déployer un service de messagerie électronique interne sécurisé et autonome,
 - Sécurisation d'un service de messagerie (SSL, antivirus, antispam)
 - Diagnostic et dépannage système (conflits de ports, résolution DNS, services)
 
+## Outils utilisés
+Zimbra Collaboration Suite (ZCS 8.8.11 Open Source), Ubuntu, dnsmasq, ClamAV, SpamAssassin
+
 ## Rapport
 📄 [Rapport_Technique_Zimbra_Messagerie_Interne.pdf](./Rapport_Technique_Zimbra_Messagerie_Interne.pdf)
