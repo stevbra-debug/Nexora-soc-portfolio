@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kamdem Tchuenkam Steve Brayane — Portfolio cybersécurité</title>
+<meta name="description" content="Portfolio cybersécurité de Kamdem Tchuenkam Steve Brayane, professionnel junior orienté SOC / blue team — labs pratiques, compétences, certifications CCNA, CEH, Security+, Fortinet NSE4.">
+<meta property="og:title" content="Kamdem Tchuenkam Steve Brayane — Portfolio cybersécurité">
+<meta property="og:description" content="Labs pratiques en sécurité défensive (SOC, réseau, applicatif) et projets indépendants — certifications CCNA, CEH, Security+, Fortinet NSE4.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container">
+    <a href="#top" class="nav-name">steve-brayane<span class="dot">.</span>sec</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Ouvrir le menu">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">À propos</a></li>
+      <li><a href="#projects">Projets</a></li>
+      <li><a href="#skills">Compétences</a></li>
+      <li><a href="#experience">Expérience</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="container hero-content">
+    <p class="eyebrow"><span class="ping"></span>disponible pour des opportunités SOC / blue team</p>
+    <h1>Kamdem Tchuenkam Steve Brayane</h1>
+    <p class="role mono"><span id="roleText"></span></p>
+    <p class="lede">Je construis des environnements de sécurité défensive de bout en bout — annuaire d'entreprise, SIEM, segmentation réseau, détection d'attaques web — pour démontrer, par la pratique, ce que je sais faire plutôt que ce que je prétends savoir.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="#projects">voir mes projets</a>
+      <a class="btn" href="https://github.com/stevbra-debug" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="btn" href="https://www.linkedin.com/in/steve-brayane-kamdem-tchuenkam-00b596297" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="about">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="num mono">01 — profil</span>
+        <h2>À propos</h2>
+      </div>
+      <div class="about-grid reveal">
+        <div>
+          <p class="lede-text">Professionnel junior en cybersécurité, orienté sécurité défensive (SOC / blue team). Je m'entraîne sur des cas pratiques réalistes : déploiement et durcissement d'infrastructures, détection d'activité suspecte avec un SIEM, et réponse à incident.</p>
+          <p>Mon intérêt principal va à la détection et à l'analyse — comprendre comment une attaque se déroule pour mieux la repérer et la contrer. Je complète cette approche défensive par quelques projets de sécurité offensive, pour mieux comprendre les deux côtés d'un incident.</p>
+        </div>
+        <div class="fact-list">
+          <div class="fact"><span class="k">Formation</span><span class="v">Licence en informatique — Université de Dschang</span></div>
+          <div class="fact"><span class="k">Certifications</span><span class="v">CCNA · CEH · Security+ · Fortinet NSE4</span></div>
+          <div class="fact"><span class="k">Orientation</span><span class="v">SOC / Blue Team</span></div>
+          <div class="fact"><span class="k">Basé à</span><span class="v">Cameroun</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="num mono">02 — projets</span>
+        <h2>Projets de cybersécurité</h2>
+        <p class="section-lede">Huit environnements pratiques, documentés par un rapport technique. Cliquez sur une carte pour le détail.</p>
+      </div>
+      <div class="grid" id="projectGrid"></div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="num mono">03 — compétences</span>
+        <h2>Compétences</h2>
+      </div>
+      <div class="skill-grid reveal">
+        <div class="skill-block">
+          <span class="k">SOC / détection</span>
+          <div class="chip-row">
+            <span class="chip">Wazuh</span><span class="chip">Suricata</span><span class="chip">Analyse de logs</span><span class="chip">Recherche d'IOC</span>
+          </div>
+        </div>
+        <div class="skill-block">
+          <span class="k">Sécurité réseau</span>
+          <div class="chip-row">
+            <span class="chip">FortiGate / FortiOS</span><span class="chip">VLAN</span><span class="chip">ACL</span><span class="chip">OSPF / HSRP</span>
+          </div>
+        </div>
+        <div class="skill-block">
+          <span class="k">Sécurité applicative</span>
+          <div class="chip-row">
+            <span class="chip">OWASP Top 10</span><span class="chip">ModSecurity</span><span class="chip">DVWA</span><span class="chip">Kali Linux</span>
+          </div>
+        </div>
+        <div class="skill-block">
+          <span class="k">Infrastructure</span>
+          <div class="chip-row">
+            <span class="chip">Active Directory</span><span class="chip">DNS / DHCP</span><span class="chip">Zimbra</span><span class="chip">Windows Server / Linux</span>
+          </div>
+        </div>
+        <div class="skill-block">
+          <span class="k">Réponse à incident</span>
+          <div class="chip-row">
+            <span class="chip">Triage phishing</span><span class="chip">Analyse malware</span><span class="chip">En-têtes SMTP</span>
+          </div>
+        </div>
+        <div class="skill-block">
+          <span class="k">Outils</span>
+          <div class="chip-row">
+            <span class="chip">Nmap</span><span class="chip">Wireshark</span><span class="chip">Cisco Packet Tracer</span><span class="chip">SIPVicious</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="num mono">04 — expérience</span>
+        <h2>Expérience professionnelle</h2>
+      </div>
+      <div class="timeline reveal">
+        <div class="tl-item">
+          <span class="period mono">Février 2024 – Mars 2025</span>
+          <h3>Technicien réseau</h3>
+          <span class="org">Bensoceity</span>
+          <ul>
+            <li>Déploiement et administration réseau</li>
+            <li>Conception et installation d'un réseau local</li>
+            <li>Installation et configuration d'équipements switch</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="num mono">05 — formation</span>
+        <h2>Formation</h2>
+      </div>
+      <div class="timeline reveal">
+        <div class="tl-item">
+          <span class="period mono">Licence</span>
+          <h3>Licence en informatique</h3>
+          <span class="org">Université de Dschang</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="num mono">06 — certifications</span>
+        <h2>Certifications</h2>
+      </div>
+      <div class="cert-grid reveal">
+        <div class="cert-tile"><div class="code mono">CCNA</div><div class="name">Cisco Certified Network Associate</div></div>
+        <div class="cert-tile"><div class="code mono">CEH</div><div class="name">Certified Ethical Hacker</div></div>
+        <div class="cert-tile"><div class="code mono">Security+</div><div class="name">CompTIA Security+</div></div>
+        <div class="cert-tile"><div class="code mono">NSE4</div><div class="name">Fortinet Network Security Expert 4</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="num mono">07 — contact</span>
+        <h2>Contact</h2>
+        <p class="section-lede">Ouvert aux échanges et aux opportunités côté SOC / sécurité défensive.</p>
+      </div>
+      <div class="contact-row reveal">
+        <a class="btn primary" href="mailto:stevebrayane99@gmail.com">stevebrayane99@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/steve-brayane-kamdem-tchuenkam-00b596297" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a class="btn" href="https://github.com/stevbra-debug" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container" style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.6rem; width:100%;">
+    <span>© 2026 Kamdem Tchuenkam Steve Brayane</span>
+    <span class="mono">build: html · css · js</span>
+  </div>
+</footer>
+
+<div class="modal-backdrop" id="modalBackdrop" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-head">
+      <div>
+        <span class="card-id mono" id="modalId"></span>
+        <h3 id="modalTitle"></h3>
+      </div>
+      <button class="modal-close" id="modalClose" aria-label="Fermer">✕</button>
+    </div>
+    <div class="modal-tags" id="modalTags"></div>
+    <div class="modal-section"><span class="k">Environnement</span><p class="v" id="modalEnv"></p></div>
+    <div class="modal-section"><span class="k">Ce que j'ai mis en œuvre</span><p class="v" id="modalBuilt"></p></div>
+    <div class="modal-section"><span class="k">Concepts de sécurité démontrés</span><p class="v" id="modalConcepts"></p></div>
+    <div class="modal-section"><span class="k">Ce que j'ai appris</span><p class="v" id="modalLearned"></p></div>
+    <a class="modal-link" id="modalLink" href="#" target="_blank" rel="noopener">voir le rapport sur GitHub →</a>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
