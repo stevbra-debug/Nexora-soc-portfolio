@@ -15,6 +15,12 @@ Chaque lab est documenté par un rapport technique complet (captures d'écran, c
 | 5 | [WAF & détection d'attaques web](./lab5-waf-dvwa) | DVWA, SQLi/XSS, ModSecurity + OWASP CRS, intégration SOC | ✅ Terminé |
 | 6 | [Réseau d'entreprise Packet Tracer](./lab6-reseau-packet-tracer) | VLAN, OSPF, HSRP, ACL, NAT, DHCP snooping, VoIP, Wi-Fi | 🔄 En cours |
 
+## Autres projets
+
+| Projet | Thème | Statut |
+|--------|-------|--------|
+| [Hacking d'un serveur VoIP](./projet-voip-hacking) | Intrusion et exploitation d'un service VoIP (offensif, hors labs SOC) | ✅ Terminé |
+
 ## À propos
 
 Ce portfolio est maintenu par [stevbra-debug](https://github.com/stevbra-debug) dans le cadre d'une spécialisation SOC / cybersécurité défensive.
